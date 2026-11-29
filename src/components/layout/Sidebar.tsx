@@ -256,6 +256,17 @@ export const SIMULATION_MODULES = [
     description: 'Centripetal force on banked curves. Analyze ideal speed, friction requirements, and sliding limits.',
     badge: 'Introductory',
   },
+  {
+    id: 'work-and-work-energy-theorem',
+    name: 'Work & Energy',
+    category: 'Classical Mechanics',
+    path: '/sim/work-and-work-energy-theorem',
+    icon: Activity,
+    color: 'text-amber-400',
+    bgColor: 'bg-amber-500/10',
+    description: 'Work-Energy Theorem: relate net work done by forces to change in kinetic energy.',
+    badge: 'Introductory',
+  },
 ];
 
 interface SidebarProps {
