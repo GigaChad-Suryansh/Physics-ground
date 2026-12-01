@@ -1427,3 +1427,30 @@ Each entry records one GitHub Actions run. Persistent state lives in progress.js
 
 ---
 
+## Day 56 — 2026-12-01
+
+- **Workflow run:** [#62](https://github.com/GigaChad-Suryansh/Physics-ground/actions/runs/46607544719)
+- **Trigger:** workflow_dispatch
+- **Gemini status:** success
+- **Gemini model:** gemini-3.6-flash
+- **Baseline tests exit code:** 0 (0 = passed)
+- **Baseline build exit code:** 0 (0 = passed)
+- **Independent verification (build + tests):** passed
+- **Repair attempt:** skipped
+- **Gemini error output:** Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience. Warning: --allowed-tools cli argument and tools.allowed in settings.json are deprecated and will be removed in 1.0: Migrate to Policy Engine: https://geminicli.com/docs/core/policy-engine/ YOLO mode is enabled. All tool calls will be automatically approved. YOLO mode is enabled. All tool calls will be automatically approved. Ripgrep is not available. Falling back to GrepTool. Error executing tool update_topic: Tool "update_topic" not found. Did you mean one of: "write_file", "read_file", "replace"? Error executing tool run_shell_command: Tool execution denied by policy. Attempt 1 failed: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit.  * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.6-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 24.738191663s. Suggested retry after 24s.. Retrying after 26967ms...
+- **Gemini summary:** Completed **Step 1 of Concept 18: Kinetic and potential energy**.  ### Summary of Changes: 1. **Created `src/physics/mechanics/kinetic-and-potential-energy.ts`**:    - Pure TypeScript physics module defining `KineticPotentialParams`, `EnergyState`, and `DEFAULT_ENERGY_PARAMS`.    - Exported analytical calculation functions: `calculateKineticEnergy`, `calculateGravitationalPE`, `calculateElasticPE`, `getEnergyState`, `calculateFreeFallEnergyState`, and `calculateSpeedFromEnergy`.    - Documented core energy equations, conservation principle, and physical assumptions in the file header.  2. **Created `src/tests/kinetic-and-potential-energy.test.ts`**:    - Unit tests evaluating kinetic energy, gravitational potential energy, elastic potential energy, mechanical energy conservation during fre
+- **Changes present after verification:**
+  - ` M roadmap/progress.json`
+  - `?? src/physics/mechanics/kinetic-and-potential-energy.ts`
+  - `?? src/tests/kinetic-and-potential-energy.test.ts`
+
+- **Saved progress snapshot:**
+  - **Last outcome:** success
+  - **Last run:** 2026-12-01T08:32:20.074Z
+  - **Current task:** Concept 18: physics module + tests done and verified
+  - **Last completed concept ID:** 17
+  - **Completed concepts:** 17
+  - **Notes:** Concept 18: physics module + tests was built and verified. The next run continues from the files on disk.
+
+---
+
