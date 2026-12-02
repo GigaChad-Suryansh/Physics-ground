@@ -20,6 +20,7 @@ import { FrictionAndInclinedPlanesPage } from './simulations/friction-and-inclin
 import { CircularMotionAndCentripetalAccelerationPage } from './simulations/circular-motion-and-centripetal-acceleration/CircularMotionAndCentripetalAccelerationPage';
 import { CentripetalForceAndBankedRoadsPage } from './simulations/centripetal-force-and-banked-roads/CentripetalForceAndBankedRoadsPage';
 import { WorkAndWorkEnergyTheoremPage } from './simulations/work-and-work-energy-theorem/WorkAndWorkEnergyTheoremPage';
+import { KineticAndPotentialEnergyPage } from './simulations/kinetic-and-potential-energy/KineticAndPotentialEnergyPage';
 import { OrbitalPage } from './simulations/orbital/OrbitalPage';
 import { WavesPage } from './simulations/waves/WavesPage';
 import { CircuitsPage } from './simulations/circuits/CircuitsPage';
@@ -49,6 +50,7 @@ export const App: React.FC = () => {
         <Route path="/sim/circular-motion-and-centripetal-acceleration" element={<CircularMotionAndCentripetalAccelerationPage />} />
         <Route path="/sim/centripetal-force-and-banked-roads" element={<CentripetalForceAndBankedRoadsPage />} />
         <Route path="/sim/work-and-work-energy-theorem" element={<WorkAndWorkEnergyTheoremPage />} />
+        <Route path="/sim/kinetic-and-potential-energy" element={<KineticAndPotentialEnergyPage />} />
         <Route path="/sim/orbital" element={<OrbitalPage />} />
         <Route path="/sim/waves" element={<WavesPage />} />
         <Route path="/sim/circuits" element={<CircuitsPage />} />
