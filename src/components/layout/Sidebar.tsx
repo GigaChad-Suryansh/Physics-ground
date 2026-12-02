@@ -267,6 +267,17 @@ export const SIMULATION_MODULES = [
     description: 'Work-Energy Theorem: relate net work done by forces to change in kinetic energy.',
     badge: 'Introductory',
   },
+  {
+    id: 'kinetic-and-potential-energy',
+    name: 'Kinetic & Potential Energy',
+    category: 'Classical Mechanics',
+    path: '/sim/kinetic-and-potential-energy',
+    icon: Activity,
+    color: 'text-emerald-400',
+    bgColor: 'bg-emerald-500/10',
+    description: 'Kinetic energy, gravitational and elastic potential energy, and mechanical energy conservation.',
+    badge: 'Introductory',
+  },
 ];
 
 interface SidebarProps {
