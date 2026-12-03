@@ -1,6 +1,6 @@
 {
   "roadmap_version": "1.0.0",
-  "last_completed_id": 17,
+  "last_completed_id": 18,
   "completed_ids": [
     1,
     2,
@@ -18,16 +18,17 @@
     14,
     15,
     16,
-    17
+    17,
+    18
   ],
-  "current_task": "Concept 18: simulation page + registration done and verified",
-  "last_run": "2026-12-02T08:33:14.357Z",
+  "current_task": "Completed concept 18: Kinetic and potential energy",
+  "last_run": "2026-12-03T08:31:19.439Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 18: simulation page + registration was built and verified. The next run continues from the files on disk.",
+  "notes": "Concept 18 (Kinetic and potential energy) is integrated (physics module, page, route) and was marked complete by the workflow.",
   "last_failure": null
 }
