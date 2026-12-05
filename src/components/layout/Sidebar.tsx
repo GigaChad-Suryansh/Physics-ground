@@ -278,6 +278,17 @@ export const SIMULATION_MODULES = [
     description: 'Kinetic energy, gravitational and elastic potential energy, and mechanical energy conservation.',
     badge: 'Introductory',
   },
+  {
+    id: 'conservation-of-mechanical-energy',
+    name: 'Energy Conservation',
+    category: 'Classical Mechanics',
+    path: '/sim/conservation-of-mechanical-energy',
+    icon: Activity,
+    color: 'text-amber-400',
+    bgColor: 'bg-amber-500/10',
+    description: 'Principle of Conservation of Mechanical Energy: the sum of kinetic and potential energy remains constant in an isolated system.',
+    badge: 'Introductory',
+  },
 ];
 
 interface SidebarProps {
