@@ -1,6 +1,6 @@
 {
   "roadmap_version": "1.0.0",
-  "last_completed_id": 18,
+  "last_completed_id": 19,
   "completed_ids": [
     1,
     2,
@@ -19,16 +19,17 @@
     15,
     16,
     17,
-    18
+    18,
+    19
   ],
-  "current_task": "Concept 19: simulation page + registration done and verified",
-  "last_run": "2026-12-05T08:32:39.355Z",
+  "current_task": "Completed concept 19: Conservation of mechanical energy",
+  "last_run": "2026-12-06T08:30:57.696Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 19: simulation page + registration was built and verified. The next run continues from the files on disk.",
+  "notes": "Concept 19 (Conservation of mechanical energy) is integrated (physics module, page, route) and was marked complete by the workflow.",
   "last_failure": null
 }
