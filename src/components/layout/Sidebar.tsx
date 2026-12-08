@@ -289,6 +289,17 @@ export const SIMULATION_MODULES = [
     description: 'Principle of Conservation of Mechanical Energy: the sum of kinetic and potential energy remains constant in an isolated system.',
     badge: 'Introductory',
   },
+  {
+    id: 'momentum-impulse-and-collisions',
+    name: 'Momentum & Collisions',
+    category: 'Classical Mechanics',
+    path: '/sim/momentum-impulse-and-collisions',
+    icon: Activity,
+    color: 'text-sky-400',
+    bgColor: 'bg-sky-500/10',
+    description: 'Momentum, impulse, conservation of linear momentum, and elastic vs inelastic collisions.',
+    badge: 'Introductory',
+  },
 ];
 
 interface SidebarProps {
