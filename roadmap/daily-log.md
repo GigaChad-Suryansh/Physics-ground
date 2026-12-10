@@ -1660,3 +1660,30 @@ Each entry records one GitHub Actions run. Persistent state lives in progress.js
 
 ---
 
+## Day 65 — 2026-12-10
+
+- **Workflow run:** [#71](https://github.com/GigaChad-Suryansh/Physics-ground/actions/runs/48505222403)
+- **Trigger:** workflow_dispatch
+- **Gemini status:** success
+- **Gemini model:** gemini-3.6-flash
+- **Baseline tests exit code:** 0 (0 = passed)
+- **Baseline build exit code:** 0 (0 = passed)
+- **Independent verification (build + tests):** passed
+- **Repair attempt:** skipped
+- **Gemini error output:** Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience. Warning: --allowed-tools cli argument and tools.allowed in settings.json are deprecated and will be removed in 1.0: Migrate to Policy Engine: https://geminicli.com/docs/core/policy-engine/ YOLO mode is enabled. All tool calls will be automatically approved. YOLO mode is enabled. All tool calls will be automatically approved. Ripgrep is not available. Falling back to GrepTool. Error executing tool run_shell_command: Tool execution denied by policy. Error executing tool run_shell_command: Tool execution denied by policy.
+- **Gemini summary:** I have completed Step 1 for concept 21 ("Centre of mass and balance").  ### Summary of Changes: 1. **Physics Engine Module:** Created `src/physics/mechanics/centre-of-mass-and-balance.ts`    - Defines `MassObject`, `SupportBase`, `CentreOfMassParams`, and `CentreOfMassState` interfaces.    - Provides analytical calculation functions for total mass (`calculateTotalMass`), center of mass vector (`calculateCentreOfMass`), net torque around a pivot (`calculateNetTorque`), and equilibrium state determination (`computeCentreOfMassState`).    - Fully documented with equations and physical assumptions.  2. **Unit Tests:** Created `src/tests/centre-of-mass-and-balance.test.ts`    - Includes 6 comprehensive test cases verifying 1D/2D center of mass calculations, torque balance, stability against piv
+- **Changes present after verification:**
+  - ` M roadmap/progress.json`
+  - `?? src/physics/mechanics/centre-of-mass-and-balance.ts`
+  - `?? src/tests/centre-of-mass-and-balance.test.ts`
+
+- **Saved progress snapshot:**
+  - **Last outcome:** success
+  - **Last run:** 2026-12-10T08:31:35.315Z
+  - **Current task:** Concept 21: physics module + tests done and verified
+  - **Last completed concept ID:** 20
+  - **Completed concepts:** 20
+  - **Notes:** Concept 21: physics module + tests was built and verified. The next run continues from the files on disk.
+
+---
+
