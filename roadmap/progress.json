@@ -23,14 +23,14 @@
     19,
     20
   ],
-  "current_task": "Completed concept 20: Momentum, impulse, and collisions",
-  "last_run": "2026-12-09T08:30:56.125Z",
+  "current_task": "Concept 21: physics module + tests done and verified",
+  "last_run": "2026-12-10T08:31:35.315Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 20 (Momentum, impulse, and collisions) is integrated (physics module, page, route) and was marked complete by the workflow.",
+  "notes": "Concept 21: physics module + tests was built and verified. The next run continues from the files on disk.",
   "last_failure": null
 }
