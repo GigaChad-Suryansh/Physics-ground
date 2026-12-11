@@ -23,6 +23,7 @@ import { WorkAndWorkEnergyTheoremPage } from './simulations/work-and-work-energy
 import { KineticAndPotentialEnergyPage } from './simulations/kinetic-and-potential-energy/KineticAndPotentialEnergyPage';
 import { ConservationOfMechanicalEnergyPage } from './simulations/conservation-of-mechanical-energy/ConservationOfMechanicalEnergyPage';
 import { MomentumImpulseAndCollisionsPage } from './simulations/momentum-impulse-and-collisions/MomentumImpulseAndCollisionsPage';
+import { CentreOfMassAndBalancePage } from './simulations/centre-of-mass-and-balance/CentreOfMassAndBalancePage';
 import { OrbitalPage } from './simulations/orbital/OrbitalPage';
 import { WavesPage } from './simulations/waves/WavesPage';
 import { CircuitsPage } from './simulations/circuits/CircuitsPage';
@@ -55,6 +56,7 @@ export const App: React.FC = () => {
         <Route path="/sim/kinetic-and-potential-energy" element={<KineticAndPotentialEnergyPage />} />
         <Route path="/sim/conservation-of-mechanical-energy" element={<ConservationOfMechanicalEnergyPage />} />
         <Route path="/sim/momentum-impulse-and-collisions" element={<MomentumImpulseAndCollisionsPage />} />
+        <Route path="/sim/centre-of-mass-and-balance" element={<CentreOfMassAndBalancePage />} />
         <Route path="/sim/orbital" element={<OrbitalPage />} />
         <Route path="/sim/waves" element={<WavesPage />} />
         <Route path="/sim/circuits" element={<CircuitsPage />} />
