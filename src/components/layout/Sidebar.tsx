@@ -9,6 +9,7 @@ import {
   Cpu,
   Eye,
   SlidersHorizontal,
+  Scale,
   Home,
   BookOpen
 } from 'lucide-react';
@@ -299,6 +300,17 @@ export const SIMULATION_MODULES = [
     bgColor: 'bg-sky-500/10',
     description: 'Momentum, impulse, conservation of linear momentum, and elastic vs inelastic collisions.',
     badge: 'Introductory',
+  },
+  {
+    id: 'centre-of-mass-and-balance',
+    name: 'Centre of Mass & Balance',
+    category: 'Classical Mechanics',
+    path: '/sim/centre-of-mass-and-balance',
+    icon: Scale,
+    color: 'text-amber-400',
+    bgColor: 'bg-amber-500/10',
+    description: 'Explore center of mass for point masses, net torque around a pivot, and static equilibrium support bases.',
+    badge: 'Intermediate',
   },
 ];
 
