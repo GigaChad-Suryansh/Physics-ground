@@ -1,6 +1,6 @@
 {
   "roadmap_version": "1.0.0",
-  "last_completed_id": 20,
+  "last_completed_id": 21,
   "completed_ids": [
     1,
     2,
@@ -21,16 +21,17 @@
     17,
     18,
     19,
-    20
+    20,
+    21
   ],
-  "current_task": "Concept 21: simulation page + registration done and verified",
-  "last_run": "2026-12-11T08:32:36.610Z",
+  "current_task": "Completed concept 21: Centre of mass and balance",
+  "last_run": "2026-12-12T08:30:55.803Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 21: simulation page + registration was built and verified. The next run continues from the files on disk.",
+  "notes": "Concept 21 (Centre of mass and balance) is integrated (physics module, page, route) and was marked complete by the workflow.",
   "last_failure": null
 }
