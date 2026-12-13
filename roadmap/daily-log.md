@@ -1738,3 +1738,30 @@ Each entry records one GitHub Actions run. Persistent state lives in progress.js
 
 ---
 
+## Day 68 — 2026-12-13
+
+- **Workflow run:** [#74](https://github.com/GigaChad-Suryansh/Physics-ground/actions/runs/49087403234)
+- **Trigger:** workflow_dispatch
+- **Gemini status:** success
+- **Gemini model:** gemini-3.6-flash
+- **Baseline tests exit code:** 0 (0 = passed)
+- **Baseline build exit code:** 0 (0 = passed)
+- **Independent verification (build + tests):** passed
+- **Repair attempt:** skipped
+- **Gemini error output:** Warning: 256-color support not detected. Using a terminal with at least 256-color support is recommended for a better visual experience. Warning: --allowed-tools cli argument and tools.allowed in settings.json are deprecated and will be removed in 1.0: Migrate to Policy Engine: https://geminicli.com/docs/core/policy-engine/ YOLO mode is enabled. All tool calls will be automatically approved. YOLO mode is enabled. All tool calls will be automatically approved. Ripgrep is not available. Falling back to GrepTool. Error executing tool run_shell_command: Tool execution denied by policy. Error executing tool run_shell_command: Tool execution denied by policy.
+- **Gemini summary:** Created the physics module for concept 22 "Torque and moment of force" and its unit tests:  1. **`src/physics/mechanics/torque-and-moment-of-force.ts`**:    - Pure TypeScript physics module defining torque $\tau = \vec{r} \times \vec{F}$, lever arm calculation, angular acceleration $\alpha = \tau / I$, and numerical step integration.    - Header comments document physical equations and assumptions.  2. **`src/tests/torque-and-moment-of-force.test.ts`**:    - Unit tests verifying analytical cross-product torque, magnitude-angle torque, lever arm calculation, rotational acceleration, kinematics state updates, and perpendicular vs parallel edge cases against hand-computed values.  ### Verification Results - `npx tsc --noEmit`: 0 errors - `npx vitest run`: 18/18 test files passed (154/154 test
+- **Changes present after verification:**
+  - ` M roadmap/progress.json`
+  - `?? src/physics/mechanics/torque-and-moment-of-force.ts`
+  - `?? src/tests/torque-and-moment-of-force.test.ts`
+
+- **Saved progress snapshot:**
+  - **Last outcome:** success
+  - **Last run:** 2026-12-13T08:32:08.660Z
+  - **Current task:** Concept 22: physics module + tests done and verified
+  - **Last completed concept ID:** 21
+  - **Completed concepts:** 21
+  - **Notes:** Concept 22: physics module + tests was built and verified. The next run continues from the files on disk.
+
+---
+
