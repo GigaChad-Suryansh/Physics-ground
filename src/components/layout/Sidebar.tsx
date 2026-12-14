@@ -10,6 +10,7 @@ import {
   Eye,
   SlidersHorizontal,
   Scale,
+  RotateCw,
   Home,
   BookOpen
 } from 'lucide-react';
@@ -310,6 +311,17 @@ export const SIMULATION_MODULES = [
     color: 'text-amber-400',
     bgColor: 'bg-amber-500/10',
     description: 'Explore center of mass for point masses, net torque around a pivot, and static equilibrium support bases.',
+    badge: 'Intermediate',
+  },
+  {
+    id: 'torque-and-moment-of-force',
+    name: 'Torque & Moment of Force',
+    category: 'Rotation, Gravitation, and Oscillations',
+    path: '/sim/torque-and-moment-of-force',
+    icon: RotateCw,
+    color: 'text-emerald-400',
+    bgColor: 'bg-emerald-500/10',
+    description: 'Calculate torque vectors, lever arms, rotational acceleration, and rotational inertia dynamics.',
     badge: 'Intermediate',
   },
 ];
