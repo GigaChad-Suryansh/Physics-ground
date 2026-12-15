@@ -1,6 +1,6 @@
 {
   "roadmap_version": "1.0.0",
-  "last_completed_id": 21,
+  "last_completed_id": 22,
   "completed_ids": [
     1,
     2,
@@ -22,16 +22,17 @@
     18,
     19,
     20,
-    21
+    21,
+    22
   ],
-  "current_task": "Concept 22: simulation page + registration done and verified",
-  "last_run": "2026-12-14T08:34:30.578Z",
+  "current_task": "Completed concept 22: Torque and moment of force",
+  "last_run": "2026-12-15T08:30:46.666Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 22: simulation page + registration was built and verified. The next run continues from the files on disk.",
+  "notes": "Concept 22 (Torque and moment of force) is integrated (physics module, page, route) and was marked complete by the workflow.",
   "last_failure": null
 }
