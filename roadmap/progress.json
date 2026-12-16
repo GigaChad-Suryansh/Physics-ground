@@ -25,14 +25,14 @@
     21,
     22
   ],
-  "current_task": "Completed concept 22: Torque and moment of force",
-  "last_run": "2026-12-15T08:30:46.666Z",
+  "current_task": "Concept 23: physics module + tests done and verified",
+  "last_run": "2026-12-16T08:33:05.587Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 22 (Torque and moment of force) is integrated (physics module, page, route) and was marked complete by the workflow.",
+  "notes": "Concept 23: physics module + tests was built and verified. The next run continues from the files on disk.",
   "last_failure": null
 }

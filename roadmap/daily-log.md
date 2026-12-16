@@ -1816,3 +1816,30 @@ Each entry records one GitHub Actions run. Persistent state lives in progress.js
 
 ---
 
+## Day 71 — 2026-12-16
+
+- **Workflow run:** [#77](https://github.com/GigaChad-Suryansh/Physics-ground/actions/runs/49753923327)
+- **Trigger:** workflow_dispatch
+- **Gemini status:** success
+- **Gemini model:** gemini-3.6-flash
+- **Baseline tests exit code:** 0 (0 = passed)
+- **Baseline build exit code:** 0 (0 = passed)
+- **Independent verification (build + tests):** passed
+- **Repair attempt:** skipped
+- **Gemini error output:** e automatically approved. Ripgrep is not available. Falling back to GrepTool. Error executing tool run_shell_command: Tool execution denied by policy. Attempt 1 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request     at file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:281337:13     at async Models.generateContentStream (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:282358:16)     at async file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:335564:18     at async file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:303228:22     at async retryWithBackoff (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:331799:22)     at async GeminiChat.makeApiCallAndProcessStream (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:354266:28)     at async GeminiChat.streamWithRetries (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:353926:28)     at async Turn.run (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:355077:24)     at async GeminiClient.processTurn (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369835:22)     at async GeminiClient.sendMessageStream (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-N75JASHD.js:369932:14) Error executing tool run_shell_command: Tool execution denied by policy.
+- **Gemini summary:** Completed Step 1 of Concept 23 ("Rotational equilibrium"):  1. Created `src/physics/mechanics/rotational-equilibrium.ts`:    - Documented concepts and equations for torque ($\tau = r F \sin\theta$), rotational equilibrium ($\sum \tau = 0$), translational equilibrium ($\sum F = 0$), beam center of mass, and moment of inertia.    - Defined `Load`, `RotationalEquilibriumParams`, and `RotationalEquilibriumState` interfaces alongside `DEFAULT_ROTATIONAL_EQUILIBRIUM_PARAMS`.    - Implemented helper functions `calculateTorque`, `calculateMomentOfInertia`, `calculateEquilibriumState`, and `calculateBalancingMass`.  2. Created `src/tests/rotational-equilibrium.test.ts`:    - Implemented 6 unit tests validating torque calculations, symmetric balanced beam equilibrium, moment of inertia & angular acc
+- **Changes present after verification:**
+  - ` M roadmap/progress.json`
+  - `?? src/physics/mechanics/rotational-equilibrium.ts`
+  - `?? src/tests/rotational-equilibrium.test.ts`
+
+- **Saved progress snapshot:**
+  - **Last outcome:** success
+  - **Last run:** 2026-12-16T08:33:05.587Z
+  - **Current task:** Concept 23: physics module + tests done and verified
+  - **Last completed concept ID:** 22
+  - **Completed concepts:** 22
+  - **Notes:** Concept 23: physics module + tests was built and verified. The next run continues from the files on disk.
+
+---
+
