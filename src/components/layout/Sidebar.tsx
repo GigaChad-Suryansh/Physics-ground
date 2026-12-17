@@ -11,6 +11,7 @@ import {
   SlidersHorizontal,
   Scale,
   RotateCw,
+  Anchor,
   Home,
   BookOpen
 } from 'lucide-react';
@@ -322,6 +323,17 @@ export const SIMULATION_MODULES = [
     color: 'text-emerald-400',
     bgColor: 'bg-emerald-500/10',
     description: 'Calculate torque vectors, lever arms, rotational acceleration, and rotational inertia dynamics.',
+    badge: 'Intermediate',
+  },
+  {
+    id: 'rotational-equilibrium',
+    name: 'Rotational Equilibrium',
+    category: 'Rotation, Gravitation, and Oscillations',
+    path: '/sim/rotational-equilibrium',
+    icon: Anchor,
+    color: 'text-sky-400',
+    bgColor: 'bg-sky-500/10',
+    description: 'Explore static equilibrium, net torque balancing, and center of mass in multi-load systems.',
     badge: 'Intermediate',
   },
 ];
