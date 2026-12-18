@@ -1,6 +1,6 @@
 {
   "roadmap_version": "1.0.0",
-  "last_completed_id": 22,
+  "last_completed_id": 23,
   "completed_ids": [
     1,
     2,
@@ -23,16 +23,17 @@
     19,
     20,
     21,
-    22
+    22,
+    23
   ],
-  "current_task": "Concept 23: simulation page + registration done and verified",
-  "last_run": "2026-12-17T08:33:15.294Z",
+  "current_task": "Completed concept 23: Rotational equilibrium",
+  "last_run": "2026-12-18T08:31:32.742Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 23: simulation page + registration was built and verified. The next run continues from the files on disk.",
+  "notes": "Concept 23 (Rotational equilibrium) is integrated (physics module, page, route) and was marked complete by the workflow.",
   "last_failure": null
 }
