@@ -30,6 +30,7 @@ import { OrbitalPage } from './simulations/orbital/OrbitalPage';
 import { WavesPage } from './simulations/waves/WavesPage';
 import { CircuitsPage } from './simulations/circuits/CircuitsPage';
 import { OpticsPage } from './simulations/optics/OpticsPage';
+import { MomentOfInertiaPage } from './simulations/moment-of-inertia/MomentOfInertiaPage';
 
 export const App: React.FC = () => {
   return (
@@ -61,6 +62,7 @@ export const App: React.FC = () => {
         <Route path="/sim/centre-of-mass-and-balance" element={<CentreOfMassAndBalancePage />} />
         <Route path="/sim/torque-and-moment-of-force" element={<TorqueAndMomentOfForcePage />} />
         <Route path="/sim/rotational-equilibrium" element={<RotationalEquilibriumPage />} />
+        <Route path="/sim/moment-of-inertia" element={<MomentOfInertiaPage />} />
         <Route path="/sim/orbital" element={<OrbitalPage />} />
         <Route path="/sim/waves" element={<WavesPage />} />
         <Route path="/sim/circuits" element={<CircuitsPage />} />

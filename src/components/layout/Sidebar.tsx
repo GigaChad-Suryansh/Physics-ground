@@ -336,6 +336,17 @@ export const SIMULATION_MODULES = [
     description: 'Explore static equilibrium, net torque balancing, and center of mass in multi-load systems.',
     badge: 'Intermediate',
   },
+  {
+    id: 'moment-of-inertia',
+    name: 'Moment of Inertia',
+    category: 'Rotation, Gravitation, and Oscillations',
+    path: '/sim/moment-of-inertia',
+    icon: RotateCw,
+    color: 'text-purple-400',
+    bgColor: 'bg-purple-500/10',
+    description: 'Rotational inertia for standard geometric shapes, Parallel Axis Theorem, and rotational dynamics.',
+    badge: 'Intermediate',
+  },
 ];
 
 interface SidebarProps {
