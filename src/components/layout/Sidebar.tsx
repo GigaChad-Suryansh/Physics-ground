@@ -347,6 +347,17 @@ export const SIMULATION_MODULES = [
     description: 'Rotational inertia for standard geometric shapes, Parallel Axis Theorem, and rotational dynamics.',
     badge: 'Intermediate',
   },
+  {
+    id: 'angular-velocity-and-angular-acceleration',
+    name: 'Angular Velocity & Acceleration',
+    category: 'Rotation, Gravitation, and Oscillations',
+    path: '/sim/angular-velocity-and-angular-acceleration',
+    icon: RotateCw,
+    color: 'text-sky-400',
+    bgColor: 'bg-sky-500/10',
+    description: 'Rotational kinematics, angular position θ, angular velocity ω, and constant angular acceleration α.',
+    badge: 'Intermediate',
+  },
 ];
 
 interface SidebarProps {
