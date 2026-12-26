@@ -2074,3 +2074,30 @@ Each entry records one GitHub Actions run. Persistent state lives in progress.js
 
 ---
 
+## Day 81 — 2026-12-26
+
+- **Workflow run:** [#87](https://github.com/GigaChad-Suryansh/Physics-ground/actions/runs/51922039005)
+- **Trigger:** workflow_dispatch
+- **Gemini status:** success
+- **Gemini model:** gemini-3.6-flash
+- **Baseline tests exit code:** 0 (0 = passed)
+- **Baseline build exit code:** 0 (0 = passed)
+- **Independent verification (build + tests):** passed
+- **Repair attempt:** skipped
+- **Gemini error output:** async Turn.run (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:355077:24) {   status: 503 } Attempt 2 failed. Retrying with backoff... Error: exception TypeError: fetch failed sending request     at file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:281337:13     at async Models.generateContentStream (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:282358:16)     at async file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:335564:18     at async file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:303228:22     at async retryWithBackoff (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:331799:22)     at async GeminiChat.makeApiCallAndProcessStream (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:354266:28)     at async GeminiChat.streamWithRetries (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:353926:28)     at async Turn.run (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:355077:24)     at async GeminiClient.processTurn (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:369835:22)     at async GeminiClient.sendMessageStream (file:///opt/hostedtoolcache/node/20.20.2/x64/lib/node_modules/@google/gemini-cli/bundle/chunk-PG6NRKGF.js:369932:14) Error executing tool run_shell_command: Tool execution denied by policy.
+- **Gemini summary:** I have completed STEP 1 for Concept 26 ("Rotational kinetic energy").  ### Summary of Changes: 1. **Physics Engine Module (`src/physics/mechanics/rotational-kinetic-energy.ts`)**:    - Implemented parameter (`RotationalEnergyParams`) and state interfaces (`RotationalEnergyState`, `InclineRollState`) along with default constants (`DEFAULT_ROTATIONAL_ENERGY_PARAMS`).    - Implemented pure functions for calculating shape factors ($c = I / mR^2$), moment of inertia, rotational ($K_{rot} = \frac{1}{2}I\omega^2$) and translational ($K_{trans} = \frac{1}{2}mv^2$) kinetic energy, as well as incline rolling speed ($v = \sqrt{\frac{2gh}{1+c}}$) and numerical integration step (`stepInclineRoll`).    - Documented concepts, assumptions, and equations in the file header comment.  2. **Unit Tests (`src/t
+- **Changes present after verification:**
+  - ` M roadmap/progress.json`
+  - `?? src/physics/mechanics/rotational-kinetic-energy.ts`
+  - `?? src/tests/rotational-kinetic-energy.test.ts`
+
+- **Saved progress snapshot:**
+  - **Last outcome:** success
+  - **Last run:** 2026-12-26T08:36:06.411Z
+  - **Current task:** Concept 26: physics module + tests done and verified
+  - **Last completed concept ID:** 25
+  - **Completed concepts:** 25
+  - **Notes:** Concept 26: physics module + tests was built and verified. The next run continues from the files on disk.
+
+---
+
