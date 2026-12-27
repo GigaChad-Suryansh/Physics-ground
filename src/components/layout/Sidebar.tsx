@@ -358,6 +358,17 @@ export const SIMULATION_MODULES = [
     description: 'Rotational kinematics, angular position θ, angular velocity ω, and constant angular acceleration α.',
     badge: 'Intermediate',
   },
+  {
+    id: 'rotational-kinetic-energy',
+    name: 'Rotational Kinetic Energy',
+    category: 'Rotation, Gravitation, and Oscillations',
+    path: '/sim/rotational-kinetic-energy',
+    icon: RotateCw,
+    color: 'text-sky-400',
+    bgColor: 'bg-sky-500/10',
+    description: 'Energy partitioning in rolling motion. Analyze how different shapes convert potential energy into translational and rotational kinetic energy.',
+    badge: 'Intermediate',
+  },
 ];
 
 interface SidebarProps {
