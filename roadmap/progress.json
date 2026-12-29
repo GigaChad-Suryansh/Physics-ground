@@ -29,14 +29,18 @@
     25,
     26
   ],
-  "current_task": "Completed concept 26: Rotational kinetic energy",
-  "last_run": "2026-12-28T08:31:10.628Z",
-  "last_outcome": "success",
+  "current_task": "Retry concept 27",
+  "last_run": "2026-12-29T08:43:08.999Z",
+  "last_outcome": "failed_verification",
   "known_bugs": [],
   "blocked_concepts": [],
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 26 (Rotational kinetic energy) is integrated (physics module, page, route) and was marked complete by the workflow.",
-  "last_failure": null
+  "notes": "Last run: the agent's changes did not pass build/tests and were discarded by the workflow. Nothing was marked complete.",
+  "last_failure": {
+    "concept_id": 27,
+    "note": "### tests failed \u001b[31m \u001b[31m×\u001b[31m computes accurate rolling state over time\u001b[39m\u001b[32m 7\u001b[2mms\u001b[22m\u001b[39m ::error file=/home/runner/work/Physics-ground/Physics-ground/src/tests/rolling-without-slipping.test.ts,title=src/tests/rolling-without-slipping.test.ts > Rolling without slipping physics module > computes accurate rolling state over time,line=72,column=30::AssertionError: expected 8.660254037844386 to be close to 8.6602, received difference is 0.0000540378443858458, but expected 0.0000499999",
+    "at": "2026-12-29T08:43:08.999Z"
+  }
 }
