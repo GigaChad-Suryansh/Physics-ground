@@ -13,7 +13,8 @@ import {
   RotateCw,
   Anchor,
   Home,
-  BookOpen
+  BookOpen,
+  Circle
 } from 'lucide-react';
 
 export const SIMULATION_MODULES = [
@@ -367,6 +368,17 @@ export const SIMULATION_MODULES = [
     color: 'text-sky-400',
     bgColor: 'bg-sky-500/10',
     description: 'Energy partitioning in rolling motion. Analyze how different shapes convert potential energy into translational and rotational kinetic energy.',
+    badge: 'Intermediate',
+  },
+  {
+    id: 'rolling-without-slipping',
+    name: 'Rolling Without Slipping',
+    category: 'Rotation, Gravitation, and Oscillations',
+    path: '/sim/rolling-without-slipping',
+    icon: Circle,
+    color: 'text-sky-400',
+    bgColor: 'bg-sky-500/10',
+    description: 'Dynamics of objects rolling down an incline without slipping. Compare different shapes and their accelerations.',
     badge: 'Intermediate',
   },
 ];
