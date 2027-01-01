@@ -1,6 +1,6 @@
 {
   "roadmap_version": "1.0.0",
-  "last_completed_id": 26,
+  "last_completed_id": 27,
   "completed_ids": [
     1,
     2,
@@ -27,16 +27,17 @@
     23,
     24,
     25,
-    26
+    26,
+    27
   ],
-  "current_task": "Concept 27: simulation page + registration done and verified",
-  "last_run": "2026-12-31T08:33:25.709Z",
+  "current_task": "Completed concept 27: Rolling without slipping",
+  "last_run": "2027-01-01T08:30:56.025Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 27: simulation page + registration was built and verified. The next run continues from the files on disk.",
+  "notes": "Concept 27 (Rolling without slipping) is integrated (physics module, page, route) and was marked complete by the workflow.",
   "last_failure": null
 }
