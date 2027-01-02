@@ -30,14 +30,14 @@
     26,
     27
   ],
-  "current_task": "Completed concept 27: Rolling without slipping",
-  "last_run": "2027-01-01T08:30:56.025Z",
+  "current_task": "Concept 28: physics module + tests done and verified",
+  "last_run": "2027-01-02T08:31:56.003Z",
   "last_outcome": "success",
   "known_bugs": [],
   "blocked_concepts": [],
   "consecutive_failures": 0,
   "latest_pull_request": null,
   "latest_deployment": null,
-  "notes": "Concept 27 (Rolling without slipping) is integrated (physics module, page, route) and was marked complete by the workflow.",
+  "notes": "Concept 28: physics module + tests was built and verified. The next run continues from the files on disk.",
   "last_failure": null
 }
